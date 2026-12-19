@@ -1,0 +1,6 @@
+{
+  "name": "JOSUU 3D Character Studio",
+  "description": "Interactive 3D viewer and GLB/OBJ exporter for the JOSUU block-style character collection featuring a custom main character.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
